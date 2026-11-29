@@ -1,4 +1,4 @@
 user-agent: *
 Allow: /
 
-sitemap: https://DOMINIO/sitemap.xml
+Sitemap: https://oscarmarquez.com/sitemap.xml

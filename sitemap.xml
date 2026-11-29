@@ -1,19 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="https://www.sitemaps.org/schemas/sitemap/0.9">
-<url><loc>https://DOMINIO/</loc></url>
-<url><loc>https://DOMINIO/HTML/instrumental.html</loc></url>
-<url><loc>https://DOMINIO/HTML/electronicos.html</loc></url>
-<url><loc>https://DOMINIO/HTML/bio.html</loc></url>
-<url><loc>https://DOMINIO/HTML/contacto.html</loc></url>
-<url><loc>https://DOMINIO/HTML/Retratos_del_Valle.html</loc></url>
-<url><loc>https://DOMINIO/HTML/Demeter.html</loc></url>
-<url><loc>https://DOMINIO/HTML/Huey.html</loc></url>
-<url><loc>https://DOMINIO/HTML/Escenas.html</loc></url>
-<url><loc>https://DOMINIO/HTML/Neonato.html</loc></url>
-<url><loc>https://DOMINIO/HTML/Maquina_Voraz.html</loc></url>
-<url><loc>https://DOMINIO/HTML/Memorial.html</loc></url>
-<url><loc>https://DOMINIO/obras/cosmofobia.html</loc></url>
-<url><loc>https://DOMINIO/eventos.html</loc></url>
-<url><loc>https://DOMINIO/obras.html</loc></url>
-<url><loc>https://DOMINIO/HTML/memoria_inmemorial.html</loc></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://oscarmarquez.com/</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Instrumental.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/electronicos.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Biografia.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/contacto.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Retratos_del_Valle.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Demeter.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Huey.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Escenas.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Neonato.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Maquina_Voraz.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Memorial.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/cosmofobia.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/Eventos.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/obras.html</loc></url>
+<url><loc>https://oscarmarquez.com/HTML/memoria_inmemorial.html</loc></url>
 </urlset>
