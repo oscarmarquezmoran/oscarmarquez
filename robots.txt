@@ -1,0 +1,4 @@
+user-agent: *
+Allow: /
+
+sitemap: https://DOMINIO/sitemap.xml

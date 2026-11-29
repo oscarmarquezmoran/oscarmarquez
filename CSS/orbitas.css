@@ -1,0 +1,213 @@
+/* CSS para páginas con sistema de órbitas */
+
+.sistema {
+    margin: 3vh 0 0;
+}
+
+/*Cursor*/
+.leyenda {
+    font-family: 'Courier Prime', "Courier New", monospace;
+    color: var(--mute);
+    text-align: center;
+    min-height: 3.4em;
+    margin: 0 auto 16px;
+    max-width: 36em;
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.leyenda b {
+    display: block;
+    color: var(--ink);
+    font-weight: 400;
+    font-size: 19px;
+}
+
+/* Lienzo */
+.sistema svg {
+    display: block;
+    width: max(280px, min(100%, calc(100vh - 225px)));
+    width: max(280px, min(100%, calc(100svh - 225px)));
+    margin: 0 auto;
+    overflow: visible;
+}
+
+/* Órbitas */
+.orb {
+    fill: none;
+    stroke: var(--ink);
+    stroke-opacity: 0.32;
+    stroke-width: 1;
+    transition: stroke-opacity 0.2s;
+}
+
+/* Medios Electrónicos */
+.orb.e {
+    stroke: var(--acento);
+    stroke-opacity: 0.4;
+}
+
+/* Obra en Proceso */
+.orb.p {
+    stroke-dasharray: 3.6;
+    stroke-opacity: 0.2;
+}
+
+/* Clicker de Órbita */
+.oh {
+    fill: none;
+    stroke: transparent;
+    cursor: pointer;
+}
+.og:hover .orb {
+    stroke-opacity: 0.85;
+}
+
+/* Sol a Inicio */
+.sun {
+    cursor: pointer;
+}
+.sun .sc {
+    transition: fill 0.2s;
+}
+.sun:hover .sc,
+.sun:focus-visible .sc{
+    fill: var(--acento);
+}
+.sun:focus-visible {
+    outline: none;
+}
+
+/* Cuerpos que orbitan */
+.b {
+    cursor: pointer;
+}
+.b:focus-visible {
+    outline: none;
+}
+.b:focus-visible .dot {
+    stroke: vr(--acento);
+    stroke-width: 2;
+}
+
+/* Área Clickeable */
+.hit {
+fill: transparent;
+}
+.dot {
+    fill: var(--ink);
+    transition: fill 0.2s;
+}
+.b.e .dot{
+    fill: var(--acento);
+}
+
+/*  Órbitas de Biografaía y Contacto */
+.b.i .dot{
+    fill: var(--bg);
+    stroke: var(--ink);
+    stroke-width: 1.5;
+}
+.b.p {
+    cursor: default;
+}
+.b.p .dot {
+    fill: var(--bg);
+    stroke: var(--mute);
+    stroke-dasharray: 2 2;
+}
+
+/* Numero Romano junto a Órbita */
+.lab {
+    font-family: "Courier Prime", "Courier New", monospace;
+    fill: var(--ink);
+    pointer-events: none;
+    paint-order: stroke;
+    stroke: var(--bg);
+    stroke-width: 5px;
+    stroke-linejoin: round;
+}
+.b.e .lab{
+    fill: var(--acento)
+}
+.b.p .lab {
+    fill:var(--mute);
+    font-style: italic;
+}
+.b:hover .lab,
+.b:focus-visible .lab,
+.b.on .lab{
+    font-weight: 700;
+}
+
+/*Texto en Anillo Exterior (RESPALDO) */
+.ring {
+    font-family: "Courier Prime", monospace;
+    fill: var(--mute);
+    letter-spacing: 0.14em;
+}
+
+/* Titulo pequeño y Centrado */
+.sistema .volver {
+    margin: 24px 0 8px;
+    max-width: none;
+    text-align: center;
+}
+.titulo-orbita {
+    margin: 8px 0 4px;
+    max-width: none;
+    text-align: center;
+    font-size: 19px;
+    line-height: 1.3;
+    font-weight: 400;
+}
+
+/* Transición */
+#dyn,
+.ring,
+.leyenda,
+.titulo-orbita,
+.sistema .volver {
+    transition: opacity 0.32s ease;
+}
+/* Transición Titulo */
+.sistema.sobre .titulo-orbita {
+    opacity: 0.3;
+}
+
+/* Entradas */
+.sistema.entrando #dyn,
+.sistema.entrando .ring,
+.sistema.entrando .leyenda,
+.sistema.entrando .titulo-orbita,
+.sistema.entrando .volver {
+    opacity: 0;
+    transition: none;
+}
+
+/* Salida */
+.sistema.saliendo #dyn,
+.sistema.saliendo .ring,
+.sistema.saliendo .leyenda,
+.sistema.saliendo .titulo-orbita,
+.sistema.saliendo .volver {
+    opacity: 0;
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    #dyn,
+    .ring,
+    .leyenda,
+    .titulo-orbita,
+    .sistema .volver {
+        transition: none;
+    }
+}
+
+@view-transition {
+    navigation: auto;
+}
+.site-header {
+    view-transition-name: cabecera;
+}

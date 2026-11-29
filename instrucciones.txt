@@ -1,0 +1,38 @@
+Instrucciones para agregar una nueva obra.
+
+I.
+Copiar el archivo .html de una de las obras que ya esté terminada dependiendo del tipo de obra. 
+Si es electrónica, copiar de electrónica.
+Si es instrumental, copiar de instrumental.
+
+II. 
+Cambiar el nombre del archivo por el de la obra, simplificar de ser necesario
+
+III.
+Dentro del archivo .html, cambiar toda la información de la obra copiada por la de la obra nueva.
+
+<HEAD>
+    <title> NOMBRE </title>
+    <meta name="description"= content="DESCRIPCIÓN DE LA OBRA">
+    <link rel="cannonical" href="CAMBIAR DIRECCIÓN HTML">
+
+METADATOS
+    <meta og:title content="NOMBRE DE OBRA | O.M">
+    <meta og:description content="DESCRIPCIÓN"
+    <meta og:url" content="URL DE NUEVA OBRA">
+    <<meta og:image="IMAGEN DE NUEVA OBRA">
+
+JS
+    "name": "NOMBRE DE OBRA",
+    "datecreated": "AÑO",
+    "startDate": "FECHA", (AÑO, MES, DIA)
+    "location": "LUGAR DE ESTRENO"
+
+<BODY>
+
+    <h1>NOMBRE DE OBRA
+    <d1 class="ficha">
+    TODO SOBRE LA FICHA TÉCNICA DE LA OBRA
+    <figure> IMÁGEN DE LA OBRA, PORTADA, PARTITURA, CÓDIGO, Y ELEGIR FORMATO (Vertical u Horizontal) SEGÚNS SEA NECESARIO
+    <Audio> AUDIO DE LA OBRA
+    <h2><p> NOTAS AL PROGRAMA DE LA OBRA
