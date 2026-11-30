@@ -1,4 +1,4 @@
 user-agent: *
 Allow: /
 
-Sitemap: https://oscarmarquez.com/sitemap.xml
+Sitemap: https://oscarmarquez.cc/sitemap.xml
